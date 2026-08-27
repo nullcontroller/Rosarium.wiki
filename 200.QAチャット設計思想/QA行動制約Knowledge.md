@@ -1,5 +1,10 @@
 # QA行動制約Knowledge
 
+> 種別：Policy Knowledge / 行動制御 / ガバナンス
+> 適用対象：RAG、QAチャット、AIエージェント
+> 対象工程：範囲判定 / 生成 / 拒否 / 移管 / 監査
+> 関連ページ：[[Instruction・Knowledge・Evidenceの責務分離]]、[[ハルシネーションの多層制御設計]]、[[人向け資料とAI向け資料の分離設計]]
+
 前ページでは、正本となるKnowledgeを一つに保ち、人向けの表示とAI向けのAccess Layerを分ける設計を整理しました。
 
 しかし、QAチャットが参照するKnowledgeは、製品仕様や操作手順だけではありません。

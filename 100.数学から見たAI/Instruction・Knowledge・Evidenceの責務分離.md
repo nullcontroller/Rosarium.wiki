@@ -1,4 +1,9 @@
-# AI設計における三つの役割
+# Instruction・Knowledge・Evidenceの責務分離
+
+> 種別：設計原則 / 責務分離 / Context設計
+> 適用対象：生成AI、RAG、QAチャット、AIエージェント
+> 対象工程：Instruction設計 / Knowledge管理 / 検索 / 生成 / 検証
+> 関連ページ：[[生成AIの条件付き確率モデル基礎]]、[[人向け資料とAI向け資料の分離設計]]、[[QA行動制約Knowledge]]
 
 AIへ渡す情報は、すべて最終的にはモデルが読み取るコンテキストになります。
 

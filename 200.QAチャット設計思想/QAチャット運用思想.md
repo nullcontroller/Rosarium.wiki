@@ -1,5 +1,10 @@
 # QAチャット運用思想
 
+> 種別：運用原則 / 参照Workflow / 責任設計
+> 適用対象：RAG、社内QA、顧客向けQA、Knowledge検索
+> 対象工程：設計 / 運用 / 監視 / 障害対応 / Knowledge更新
+> 関連ページ：[[QAチャット評価設計思想]]、[[QA行動制約Knowledge]]、[[人向け資料とAI向け資料の分離設計]]
+
 前章では、AIの確率的な出力、回答範囲、Temperatureを扱いました。
 
 ここからは、それらをQAチャットとして運用する方法を考えます。
@@ -417,4 +422,3 @@ Knowledgeとシステムの改善
 - Patrick Lewis et al., [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401), NeurIPS 2020
 - NIST, [Artificial Intelligence Risk Management Framework 1.0](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10), NIST AI 100-1, 2023
 - NIST, [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence), NIST AI 600-1, 2024
-
